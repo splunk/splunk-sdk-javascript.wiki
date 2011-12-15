@@ -1,1 +1,9 @@
-Welcome to the splunk-sdk-javascript wiki!
+# Splunk Java SDK
+
+### [[Branching Model]]
+
+### [[Frequently Asked Questions|FAQ]]
+
+### [[Issuing a New Release|Release]]
+
+### [[Contact Us]]
