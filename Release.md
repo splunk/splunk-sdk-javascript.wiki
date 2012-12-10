@@ -29,8 +29,10 @@ these steps are only meant to be taken by the SDK maintainers.
 * Push the `master` and the `1.1` tag to GitHub.
     * `git push origin master`
     * `git push --tags`
-* Upload the SDK to `npm` repository:
-    * (TODO: Get instructions from Itay...)
+* Upload the SDK to NPM repository:
+    * `npm adduser`
+        * Credentials are here: http://eswiki/JavaScript_SDK_Release
+    * `npm publish`
 * Delete the release branch:
     * `git push origin :release/1.1`
     * `git branch -d release/1.1`
