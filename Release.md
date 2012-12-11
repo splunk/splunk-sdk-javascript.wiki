@@ -19,8 +19,6 @@ these steps are only meant to be taken by the SDK maintainers.
     * Install the SDK in a clean VM.
     * Run test suite.
     * Run the SDK examples.
-* Update the `gh-pages` branch:
-    * (TODO: More details here...)
 * Merge to `master` locally. Ensure the commit message is "Release 1.1".
     * `git checkout master`
     * `git merge --no-ff -m "Release 1.1" release/1.1`
