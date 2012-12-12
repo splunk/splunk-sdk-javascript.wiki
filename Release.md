@@ -19,6 +19,9 @@ these steps are only meant to be taken by the SDK maintainers.
 * Update the version number:
     * Set `version` key in `package.json` to `1.1.0`.
       (This needs to be a 3-component string.)
+* Regenerate compiled files and check into repository.
+    * `./sdkdo compile`
+    * Commit changes.
 * Make sure the version number change didn't break anything:
     * Install the SDK in a clean VM.
     * Run test suite.
