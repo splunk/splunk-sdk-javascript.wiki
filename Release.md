@@ -29,9 +29,9 @@ these steps are only meant to be taken by the SDK maintainers.
 * Merge to `master` locally. Ensure the commit message is "Release 1.1".
     * `git checkout master`
     * `git merge --no-ff -m "Release 1.1" release/1.1`
-* Tag the above commit as `1.1`.
-    * `git tag 1.1`
-* Push the `master` and the `1.1` tag to GitHub.
+* Tag the above commit as `1.1.0`. (This needs to be a 3-component string.)
+    * `git tag 1.1.0`
+* Push the `master` and the `1.1.0` tag to GitHub.
     * `git push origin master`
     * `git push --tags`
 * Upload the SDK to NPM repository:
