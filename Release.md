@@ -16,6 +16,9 @@ these steps are only meant to be taken by the SDK maintainers.
 ### Release Steps
 
 * Create release branch off of develop (`release/1.1`).
+    * `git checkout develop`
+    * `git pull`
+    * `git checkout -b release/1.1`
 * Update the version number:
     * Set `version` key in `package.json` to `1.1.0`.
       (This needs to be a 3-component string.)
