@@ -42,7 +42,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * `git push --tags`
 * Upload the SDK to NPM repository:
     * `npm adduser`
-        * Credentials are here: http://eswiki/JavaScript_SDK_Release
+        * Credentials are here: [http://eswiki.splunk.com/JavaScript_SDK_Release](http://eswiki.splunk.com/JavaScript_SDK_Release)
     * `npm publish`
 * Delete the release branch:
     * `git push origin :release/1.2.1`
