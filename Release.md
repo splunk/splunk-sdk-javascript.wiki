@@ -36,7 +36,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * `git checkout master`
     * `git merge --no-ff -m "Release 1.2.1" release/1.2.1`
 * Tag the above commit as `1.2.1`. (This needs to be a 3-component string.)
-    * `git tag 1.2.0`
+    * `git tag 1.2.1`
 * Push the `master` and the `1.2.1` tag to GitHub.
     * `git push origin master`
     * `git push --tags`
