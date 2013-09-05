@@ -18,12 +18,12 @@ these steps are only meant to be taken by the SDK maintainers.
 
 ### Release Steps
 
-* Create release branch off of develop (`release/1.2`).
+* Create release branch off of develop (`release/1.2.1`).
     * `git checkout develop`
     * `git pull`
-    * `git checkout -b release/1.2`
+    * `git checkout -b release/1.2.1`
 * Update the version number:
-    * Set `version` key in `package.json` to `1.2.0`.
+    * Set `version` key in `package.json` to `1.2.1`.
       (This needs to be a 3-component string.)
 * Regenerate compiled files and check into repository.
     * `./sdkdo compile`
@@ -32,12 +32,12 @@ these steps are only meant to be taken by the SDK maintainers.
     * Install the SDK in a clean VM.
     * Run test suite.
     * Run the SDK examples.
-* Merge to `master` locally. Ensure the commit message is "Release 1.2".
+* Merge to `master` locally. Ensure the commit message is "Release 1.2.1".
     * `git checkout master`
-    * `git merge --no-ff -m "Release 1.2" release/1.2`
-* Tag the above commit as `1.2.0`. (This needs to be a 3-component string.)
+    * `git merge --no-ff -m "Release 1.2.1" release/1.2.1`
+* Tag the above commit as `1.2.1`. (This needs to be a 3-component string.)
     * `git tag 1.2.0`
-* Push the `master` and the `1.2.0` tag to GitHub.
+* Push the `master` and the `1.2.1` tag to GitHub.
     * `git push origin master`
     * `git push --tags`
 * Upload the SDK to NPM repository:
@@ -45,12 +45,12 @@ these steps are only meant to be taken by the SDK maintainers.
         * Credentials are here: http://eswiki/JavaScript_SDK_Release
     * `npm publish`
 * Delete the release branch:
-    * `git push origin :release/1.2`
-    * `git branch -d release/1.2`
+    * `git push origin :release/1.2.1`
+    * `git branch -d release/1.2.1`
 * Sanity check that released version works:
     * *Check with the Product Manager for what should be done here. (And update this bullet with the decision!)*
 * Create a ZIP of the SDK and send it to your Docs team:
-    * Make sure the file reflects the current version (for example, splunk-splunk-sdk-javascript-1.2.0.zip).
+    * Make sure the file reflects the current version (for example, splunk-splunk-sdk-javascript-1.2.1.zip).
     * Docs team will get the ZIP file posted to Dev Portal.
 * Work with Docs team to:
     * Post ZIP file.
