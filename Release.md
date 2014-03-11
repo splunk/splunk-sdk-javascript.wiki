@@ -23,7 +23,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * `git pull`
     * `git checkout -b release/1.3`
 * Update the version number:
-    * Set `version` key in `package.json` to `1.3`.
+    * Set `version` key in `package.json` to `1.3.0`.
       (This needs to be a 3-component string.)
     * Set the version number at the top the `readme.md`
 * Regenerate compiled files and check into repository.
@@ -36,9 +36,9 @@ these steps are only meant to be taken by the SDK maintainers.
 * Merge to `master` locally. Ensure the commit message is "Release 1.3".
     * `git checkout master`
     * `git merge --no-ff -m "Release 1.3" release/1.3`
-* Tag the above commit as `1.3`. (This needs to be a 3-component string.)
-    * `git tag 1.3`
-* Push the `master` and the `1.3` tag to GitHub.
+* Tag the above commit as `1.3.0`. (This needs to be a 3-component string.)
+    * `git tag 1.3.0`
+* Push the `master` and the `1.3.0` tag to GitHub.
     * `git push origin master`
     * `git push --tags`
 * Upload the SDK to NPM repository:
