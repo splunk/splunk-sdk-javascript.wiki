@@ -25,6 +25,7 @@ these steps are only meant to be taken by the SDK maintainers.
 * Update the version number:
     * Set `version` key in `package.json` to `1.2.1`.
       (This needs to be a 3-component string.)
+    * Set the version number at the top the `readme.md`
 * Regenerate compiled files and check into repository.
     * `./sdkdo compile`
     * Commit changes.
