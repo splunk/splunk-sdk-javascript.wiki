@@ -43,7 +43,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * `git push --tags`
 * Upload the SDK to NPM repository:
     * `npm adduser`
-        * Credentials are here: [http://eswiki.splunk.com/JavaScript_SDK_Release](http://eswiki.splunk.com/JavaScript_SDK_Release)
+        * Credentials are here: [https://confluence.splunk.com/display/PROD/JavaScript+SDK+Release](https://confluence.splunk.com/display/PROD/JavaScript+SDK+Release)
     * `npm publish`
 * Delete the release branch:
     * `git push origin :release/1.3`
