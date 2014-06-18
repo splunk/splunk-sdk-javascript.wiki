@@ -34,6 +34,8 @@ these steps are only meant to be taken by the SDK maintainers.
     * Install the SDK in a clean VM.
     * Run test suite.
     * Run the SDK examples.
+* Make sure the docs compile properly (and that they contain everything you want)
+    * `./sdkdo docs`
 * Merge to `master` locally. Ensure the commit message is "Release 1.4".
     * `git checkout master`
     * `git merge --no-ff -m "Release 1.4" release/1.4`
