@@ -15,6 +15,7 @@ these steps are only meant to be taken by the SDK maintainers.
 * Run all dev.splunk.com code samples.
 * Remove old temporary branches. This includes feature branches, old release branches, and most branches that have been merged to develop.
     * (Exception: The "promises-old" branch in the JavaScript SDK should be retained for the time being.)
+    * Other branches that **SHOULD NOT** be deleted are: `gh-pages` (for Github pages), `feature/various_fixes`, and `feature/ignore_gen_files_in_diff`.
 
 ### Release Steps
 
