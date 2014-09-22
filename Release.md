@@ -1,4 +1,4 @@
-# Splunk JavaScript SDK Release Instructions
+# Splunk SDK for JavaScript Release Instructions
 
 These are instructions on the various steps necessary to cut out a new
 release of the Splunk JavaScript SDK. Even though the instructions are public,
