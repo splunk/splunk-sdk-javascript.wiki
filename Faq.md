@@ -1,11 +1,11 @@
 # Frequently Asked Questions
 
-_NOTE: this page is meant to serve as a FAQ specifically for the Splunk JavaScript SDK.
+_NOTE: this page is meant to serve as a FAQ specifically for the Splunk SDK for JavaScript.
 For a more general FAQ about the Splunk Dev Platform in general, refer
 to the one on the Dev Portal: 
 [General FAQ](http://dev.splunk.com/view/SP-CAAADRT)_
 
-* 	**Can I contribute to the Splunk JavaScript SDK?**
+* 	**Can I contribute to the Splunk SDK for JavaScript?**
 
 	Unfortunately, not at the moment. When this changes, we'll make an
 	announcement.
