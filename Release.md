@@ -1,7 +1,7 @@
 # Splunk SDK for JavaScript Release Instructions
 
 These are instructions on the various steps necessary to cut out a new
-release of the Splunk JavaScript SDK. Even though the instructions are public,
+release of the Splunk SDK for JavaScript. Even though the instructions are public,
 these steps are only meant to be taken by the SDK maintainers.
 
 ### Prerequisites
@@ -14,7 +14,7 @@ these steps are only meant to be taken by the SDK maintainers.
 * Run all examples.
 * Run all dev.splunk.com code samples.
 * Remove old temporary branches. This includes feature branches, old release branches, and most branches that have been merged to develop.
-    * (Exception: The "promises-old" branch in the JavaScript SDK should be retained for the time being.)
+    * (Exception: The "promises-old" branch in the Splunk SDK for JavaScript should be retained for the time being.)
     * Other branches that **SHOULD NOT** be deleted are: `gh-pages` (for Github pages), and `feature/various_fixes`.
 
 ### Release Steps
