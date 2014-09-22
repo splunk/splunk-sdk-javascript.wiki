@@ -1,4 +1,4 @@
-# Splunk Java SDK
+# Splunk SDK for JavaScript
 
 ### [[Branching Model]]
 
