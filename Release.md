@@ -62,7 +62,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * Update Readme. For point releases, the version number needs to be updated at a minimum.
     * Update Changelog, includes a list of changes for the current version.
     * Update Dev Portal and push. For point releases, the "What's new" page and download links need to be updated at the very least.
-    * Publish API Reference (docs.splunk.com/Documentation/SDK).
+    * [Publish API Reference](http://docs.splunk.com/Documentation/SDK).
     * Create both MD5 and SHA-512 hashes from *final* ZIP download. Docs will contact the Web team to upload these files.
 * Hand off to marketing to announce. See next section.
 
@@ -71,7 +71,7 @@ these steps are only meant to be taken by the SDK maintainers.
 Hurrah, the new release is basically done! You can now announce it on the
 following channels:
 
-* Twitter (@splunkdev, maybe @splunk)
-* Google Groups (splunkdev)
+* Twitter ([@splunkdev](http://twitter.com/splunkdev), maybe [@splunk](http://twitter.com/splunk))
+* Google Groups ([splunkdev](https://groups.google.com/forum/#!forum/splunkdev))
 * Dev Portal (http://dev.splunk.com)
 * Dev Blog (http://blogs.splunk.com/dev)
