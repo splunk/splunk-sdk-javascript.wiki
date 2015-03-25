@@ -27,7 +27,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * Set `version` key in `package.json` to `1.7.0`.
       (This needs to be a 3-component string.)
     * Set the version number at the top and in the installation instructions the `readme.md`.
-    * Set the `SDK_UA_STRING` variable in the [`github_commits` example on line 29](https://github.com/splunk/splunk-sdk-javascript/blob/feature/modinputs/examples/modularinputs/github_commits/bin/app/github_commits.js#L29)
+    * Set the `SDK_UA_STRING` variable in the [`github_commits` example on line 29](https://github.com/splunk/splunk-sdk-javascript/blob/master/examples/modularinputs/github_commits/bin/app/github_commits.js#L29)
 * Regenerate compiled files and check into repository.
     * `./sdkdo compile`
     * Commit changes.
