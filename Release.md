@@ -65,6 +65,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * [Publish API Reference](http://docs.splunk.com/Documentation/SDK).
     * Create both MD5 and SHA-512 hashes from *final* ZIP download. Docs will contact the Web team to upload these files.
 * Hand off to marketing to announce. See next section.
+* Make an internal pull request with the updated compiled splunk.js and splunk.min.js to core
 
 ### Announce!
 
