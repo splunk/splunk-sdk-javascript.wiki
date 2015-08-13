@@ -19,12 +19,12 @@ these steps are only meant to be taken by the SDK maintainers.
 
 ### Release Steps
 
-* Create release branch off of develop (`release/1.7.1`).
+* Create release branch off of develop (`release/1.8.0`).
     * `git checkout develop`
     * `git pull`
-    * `git checkout -b release/1.7.1`
+    * `git checkout -b release/1.8.0`
 * Update the version number:
-    * Set `version` key in `package.json` to `1.7.1`.
+    * Set `version` key in `package.json` to `1.8.0`.
       (This needs to be a 3-component string.)
     * Set the version number at the top and in the installation instructions the `readme.md`.
     * Set the `SDK_UA_STRING` variable in the [`github_commits` example on line 29](https://github.com/splunk/splunk-sdk-javascript/blob/master/examples/modularinputs/github_commits/bin/app/github_commits.js#L29)
@@ -37,12 +37,12 @@ these steps are only meant to be taken by the SDK maintainers.
     * Run the SDK examples.
 * Make sure the docs compile properly (and that they contain everything you want)
     * `./sdkdo docs`
-* Merge to `master` locally. Ensure the commit message is "Release 1.7.1".
+* Merge to `master` locally. Ensure the commit message is "Release 1.8.0".
     * `git checkout master`
-    * `git merge --no-ff -m "Release 1.7.1" release/1.7.1`
-* Tag the above commit as `1.7.1`. (This needs to be a 3-component string.)
-    * `git tag 1.7.1`
-* Push the `master` and the `1.7.1` tag to GitHub.
+    * `git merge --no-ff -m "Release 1.8.0" release/1.8.0`
+* Tag the above commit as `1.8.0`. (This needs to be a 3-component string.)
+    * `git tag 1.8.0`
+* Push the `master` and the `1.8.0` tag to GitHub.
     * `git push origin master`
     * `git push --tags`
 * Upload the SDK to NPM repository:
@@ -50,12 +50,12 @@ these steps are only meant to be taken by the SDK maintainers.
         * Credentials are here: [https://confluence.splunk.com/display/PROD/JavaScript+SDK+Release](https://confluence.splunk.com/display/PROD/JavaScript+SDK+Release)
     * `npm publish`
 * Delete the release branch:
-    * `git push origin :release/1.7.1`
-    * `git branch -d release/1.7.1`
+    * `git push origin :release/1.8.0`
+    * `git branch -d release/1.8.0`
 * Sanity check that released version works:
     * *Check with the Product Manager for what should be done here. (And update this bullet with the decision!)*
 * Create a ZIP of the SDK and send it to your Docs team:
-    * Make sure the file reflects the current version (for example, splunk-splunk-sdk-javascript-1.7.1.zip).
+    * Make sure the file reflects the current version (for example, splunk-splunk-sdk-javascript-1.8.0.zip).
     * Docs team will get the ZIP file posted to Dev Portal.
 * Work with Docs team to:
     * Post ZIP file.
