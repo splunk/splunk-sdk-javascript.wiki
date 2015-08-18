@@ -10,6 +10,8 @@ these steps are only meant to be taken by the SDK maintainers.
     * Update if necessary. (For example, the version numbers will need updating.)
     * For updates that could apply to other SDKs as well, update the release instructions page for every other SDK.
 * Update changelog.
+* Regenerate compiled files for running tests and exmaples.
+    * `./sdkdo compile` (Use node 0.10.40)
 * Run test suite on full test matrix.
 * Run all examples.
 * Run all dev.splunk.com code samples.
