@@ -11,7 +11,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * For updates that could apply to other SDKs as well, update the release instructions page for every other SDK.
 * Update changelog.
 * Regenerate compiled files for running tests and exmaples.
-    * `./sdkdo compile` (Use node 0.10.40)
+    * `./sdkdo compile` (Use node 0.10.x)
 * Run test suite on full test matrix.
 * Run all examples.
 * Run all dev.splunk.com code samples.
@@ -67,7 +67,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * [Publish API Reference](http://docs.splunk.com/Documentation/SDK).
     * Create both MD5 and SHA-512 hashes from *final* ZIP download. Docs will contact the Web team to upload these files.
 * Hand off to marketing to announce. See next section.
-* Make an internal pull request with the updated compiled splunk.js and splunk.min.js to core
+* Make an internal pull request with the updated compiled splunk.js and splunk.min.js to core. [Follow these steps on the internal Confluence](https://confluence.splunk.com/display/PROD/Update+JS+SDK+in+core)
 
 ### Announce!
 
