@@ -35,7 +35,8 @@ these steps are only meant to be taken by the SDK maintainers.
     * Commit changes.
 * Make sure the version number change didn't break anything:
     * Install the SDK in a clean VM.
-    * Run test suite.
+    * Run test suite locally.
+    * Wait for [Travis CI](https://travis-ci.org/splunk/splunk-sdk-javascript) to run tests against the `release/1.8.1` branch.
     * Run the SDK examples.
 * Make sure the docs compile properly (and that they contain everything you want)
     * `./sdkdo docs`
@@ -55,10 +56,10 @@ these steps are only meant to be taken by the SDK maintainers.
     * `git push origin :release/1.8.1`
     * `git branch -d release/1.8.1`
 * Sanity check that released version works:
-    * *Check with the Product Manager for what should be done here. (And update this bullet with the decision!)*
+    * Run examples locally.
 * Create a ZIP of the SDK and send it to your Docs team:
-    * Make sure the file reflects the current version (for example, splunk-splunk-sdk-javascript-1.8.1.zip).
-    * Docs team will get the ZIP file posted to Dev Portal.
+    * Make sure the file reflects the current version (for example, `splunk-sdk-javascript-1.8.1.zip`).
+    * Download the ZIP from the [GitHub releases page](https://github.com/splunk/splunk-sdk-javascript/releases).
 * Work with Docs team to:
     * Post ZIP file.
     * Update Readme. For point releases, the version number needs to be updated at a minimum.
